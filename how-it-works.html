@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How ChainSense Works | Optical Chain Counting</title>
+<meta name="description" content="ChainSense uses a ring of infrared emitters and sensors around the anchor chain to read each link, with the windlass up/down signal for direction.">
+<link rel="canonical" href="https://getchainsense.com/how-it-works">
+
+<meta property="og:title" content="How ChainSense Works | Optical Chain Counting">
+<meta property="og:description" content="ChainSense uses a ring of infrared emitters and sensors around the anchor chain to read each link, with the windlass up/down signal for direction.">
+<meta property="og:url" content="https://getchainsense.com/how-it-works">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getchainsense.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://getchainsense.com/"}, {"@type": "ListItem", "position": 2, "name": "How it works", "item": "https://getchainsense.com/how-it-works"}]}, {"@type": "Organization", "@id": "https://getchainsense.com/#org", "name": "ChainSense", "url": "https://getchainsense.com/", "parentOrganization": {"@type": "LocalBusiness", "name": "Coast to Coast Marine Service", "url": "https://coasttocoastmarineservice.com/"}}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hdr"><div class="wrap">
+  <a class="logo" href="/"><span class="dot"></span><span>CHAINSENSE<br><small>OPTICAL CHAIN COUNTER</small></span></a>
+  <nav class="nav" aria-label="Main"><a href="/how-it-works">How it works</a><a href="/compatibility">Compatibility</a><a href="/chainsense-vs-gypsy-counters">vs. gypsy counters</a><a href="/beta-program">Beta program</a><a href="/about">About</a></nav>
+  <a class="btn btn-pri" href="/#waitlist">Waitlist</a>
+</div>
+<details class="mnav"><summary>Menu</summary><div class="wrap mnav-links"><a href="/how-it-works">How it works</a><a href="/compatibility">Compatibility</a><a href="/chainsense-vs-gypsy-counters">vs. gypsy counters</a><a href="/beta-program">Beta program</a><a href="/about">About</a><a href="/#waitlist">Join the waitlist</a></div></details>
+</header>
+<main id="main">
+<section class="hero small"><div class="wrap narrow"><p class="mono">How it works</p><h1>A ring of light around the chain.</h1><p class="lead">Infrared emitters and sensors sit in a ring around the chain path. As each link passes, it blocks a pattern of beams, and ChainSense is designed to count it.</p></div></section><section class="section"><div class="wrap narrow"><h2>Three steps</h2><ol class="steps-list"><li><strong>Detect:</strong> the ring's emitters and sensors see each link pass through.</li><li><strong>Direction:</strong> the windlass up and down signal tells it whether chain is going out or coming in.</li><li><strong>Report:</strong> the running total is designed to go out on NMEA 2000 to your helm displays.</li></ol></div></section><section class="section alt"><div class="wrap narrow"><h2>Why optical</h2><p class="muted">A gypsy-turn counter multiplies turns by a chain length per turn. If the chain slips, jumps a pocket, or the setting is wrong for your chain, the count drifts and nothing tells you. Reading the links themselves removes that step.</p>
+<h2>What we are still testing</h2><p class="muted">Bright sun, wet and muddy chain, and fast free-fall drops. We will publish results here.</p></div></section><section class="section alt" id="waitlist"><div class="wrap split">
+  <div><p class="mono">Waitlist</p><h2>Be first on the list</h2><p class="muted">ChainSense is in development and not for sale yet. Join the waitlist and tell us your chain and windlass so we test on boats like yours.</p></div>
+  <form class="form" action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="83bec29a-d299-4fc5-9b81-f709c101b5b3">
+  <input type="hidden" name="subject" value="ChainSense waitlist">
+  <input type="hidden" name="from_name" value="ChainSense website">
+  <input type="hidden" name="redirect" value="https://getchainsense.com/thank-you">
+  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+  <div><label for="role">I am</label><select id="role" name="role"><option>Boat owner</option><option>Captain</option><option>Yacht manager</option><option>Dealer or installer</option></select></div>
+  <div class="row"><div><label for="n">Name *</label><input id="n" name="name" required autocomplete="name"></div>
+  <div><label for="e">Email *</label><input id="e" name="email" type="email" required autocomplete="email"></div></div>
+  <div class="row"><div><label for="b">Boat (make, length)</label><input id="b" name="boat"></div>
+  <div><label for="c">Chain size and windlass</label><input id="c" name="chain" placeholder="e.g. 3/8 in G4, Maxwell"></div></div>
+  
+  <button class="btn btn-pri" type="submit">Join the waitlist</button>
+  <p class="muted fine">We email you when ChainSense is ready. Nothing else. <a href="/privacy-policy">Privacy</a></p>
+</form>
+</div></section>
+</main>
+<footer class="ftr"><div class="wrap">
+  <div><strong style="color:var(--text)">ChainSense</strong><br>Optical anchor-chain counter. In development, not yet for sale.<br>From the makers of <a href="https://mfdalternative.com/">MFD Alternative</a> and <a href="https://coasttocoastmarineservice.com/">Coast to Coast Marine Service</a>, San Diego.</div>
+  <nav class="fnav" aria-label="Footer"><a href="/how-it-works">How it works</a><a href="/compatibility">Compatibility</a><a href="/chainsense-vs-gypsy-counters">vs. gypsy counters</a><a href="/beta-program">Beta program</a><a href="/about">About</a><a href="/privacy-policy">Privacy</a></nav>
+  <div><a href="tel:+16196782628">(619) 678-2628</a><br>© 2026 ChainSense</div>
+</div></footer>
+</body>
+</html>
